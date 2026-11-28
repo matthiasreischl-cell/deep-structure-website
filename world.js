@@ -1,4 +1,4 @@
-import { vinylReleases, channels, shop, radio, vinylShelf, projects, projectsTeaser, projectDeck, comics, comicsShelf, videos, videoGroups, videoShelf } from './data/world-data.js?v=18';
+import { vinylReleases, channels, shop, radio, vinylShelf, projects, projectsTeaser, projectDeck, comics, comicsShelf, videos, videoGroups, videoShelf } from './data/world-data.js?v=19';
 
 const world = document.getElementById('world');
 const scene = document.getElementById('worldScene');

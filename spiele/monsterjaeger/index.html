@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Monsterjäger – Demo-Version</title>
+<title>Monsterjäger I – Der Ursprung · Demo-Version</title>
 <meta name="robots" content="noindex">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob: data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
-<link rel="stylesheet" href="style.css?v=a2ef430e">
+<link rel="stylesheet" href="style.css?v=2921298a">
 </head>
 <body>
 <canvas id="game"></canvas>
@@ -59,13 +59,14 @@
         <button data-tool="unroad" title="Weg entfernen">✖ Weg</button>
         <button data-tool="demolish" title="Gebäude und Weinreben entfernen">🔨 Abriss</button>
         <button data-tool="rotate" title="Gebäude drehen (R oder Umschalt + Mausrad)" disabled>⟳ Drehen</button>
+        <button data-tool="wallAuto" title="Barrikaden automatisch mit ihren Nachbarn verbinden" aria-pressed="true" hidden>Auto verbinden</button>
       </div>
     </div>
   </div>
 
   <div id="heropanel" class="parch">
     <img id="heroimg" alt="">
-    <div id="herostats"><div id="heroname">Monsterjäger</div><div class="bar"><div id="herohp"></div></div><div id="herolvl"></div></div>
+    <div id="herostats"><div id="heroname">Elias</div><div class="bar"><div id="herohp"></div></div><div id="herolvl"></div></div>
     <div id="heroabil">
       <button id="abRally" title="Schlachtruf (Q): Kämpfer in der Nähe +30% Schaden für 15 s">📯<span class="cd"></span></button>
       <button id="abHoly" title="Weihwasser-Wurf (E): Flächenschaden, stark gegen Untote">💧<span class="cd"></span><span id="charges"></span></button>
@@ -96,7 +97,7 @@
   <div id="demobadge">Demo-Version</div>
   <div id="titlebox">
     <h1>Monsterjäger</h1>
-    <div class="tsub2">Das Land der Seuche</div>
+    <div class="tsub2">Der Ursprung</div>
     <div class="tsub">Ein Aufbau- &amp; Strategiespiel</div>
     <div id="loadbar"><div id="loadfill"></div></div>
     <div id="titlebtns" class="hidden">
@@ -164,6 +165,6 @@
 <dialog id="d5-dialog" aria-labelledby="d5-dialog-title">
   <header class="d5-dialog-header"><h2 id="d5-dialog-title"></h2><button type="button" id="d5-close">Schließen</button></header><div id="d5-dialog-body"></div>
 </dialog>
-<script src="mj.js?v=a2ef430e"></script>
+<script src="mj.js?v=2921298a"></script>
 </body>
 </html>

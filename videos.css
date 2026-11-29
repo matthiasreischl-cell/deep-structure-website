@@ -271,3 +271,6 @@
   .world-footer .world-legal { gap: 2px; }
   .world-footer .world-legal a { padding: 12px 8px; }
 }
+
+/* Hochformat-Videos (z. B. fürs Handy gedreht) */
+.video-stage-player.is-portrait { aspect-ratio: 9 / 16; width: auto; max-width: 100%; height: min(70vh, 720px); max-height: none; margin: 0 auto; }

@@ -217,6 +217,67 @@ export const comicsShelf = {
    Bitte auch die Seite videos/index.html ergänzen (für Google). */
 export const videos = [
   {
+    id: 'der-spieler-ohne-krone',
+    group: 'musik',
+    title: "Der Spieler ohne Krone",
+    kind: "Musikvideo mit Liedtext",
+    duration: '5:06',
+    text: "Ein Mann im grünen Mantel geht durch ein leeres Theater, vorbei an Thron, Maske und Krone, hinaus in die Nacht. Ein Lied über die Rollen, die man spielt, und die Frage, wer das Urteil spricht.",
+    src: './assets/videos/der-spieler-ohne-krone.mp4',
+    poster: './assets/videos/der-spieler-ohne-krone.webp'
+  },
+  {
+    id: 'der-spieler-ohne-krone-c64',
+    group: 'musik',
+    title: "Der Spieler ohne Krone",
+    kind: "Musikvideo · C64-Pixel-Look",
+    duration: '5:06',
+    text: "Dasselbe Lied als Commodore-64-Spiel: Nach dem Ladebildschirm tritt eine kleine Figur mit Krone ins Scheinwerferlicht der Pixelbühne. Mit Liedtext zum Mitlesen.",
+    src: './assets/videos/der-spieler-ohne-krone-c64.mp4',
+    poster: './assets/videos/der-spieler-ohne-krone-c64.webp'
+  },
+  {
+    id: 'wer-entscheidet',
+    group: 'musik',
+    title: "Wer entscheidet?",
+    kind: "Musikvideo · Hochformat",
+    duration: '3:37',
+    text: "Ein Mann vor dem flackernden Fernseher, eine regennasse Stadt bei Nacht und eine Frage, die bleibt: Wer entscheidet, wenn keiner mehr weiß, was stimmt? Im Hochformat, gemacht fürs Handy.",
+    src: './assets/videos/wer-entscheidet.mp4',
+    poster: './assets/videos/wer-entscheidet.webp',
+    portrait: true
+  },
+  {
+    id: 'butterflies-again',
+    group: 'musik',
+    title: "Butterflies Again",
+    kind: "Musikvideo mit Liedtext (Englisch)",
+    duration: '3:38',
+    text: "Leuchtende Farben im Stil der 70er: ein Tanz durch eine blühende Stadt, mit Schallplatten am Himmel und Schmetterlingen im Bauch.",
+    src: './assets/videos/butterflies-again.mp4',
+    poster: './assets/videos/butterflies-again.webp'
+  },
+  {
+    id: 'gedanke',
+    group: 'musik',
+    title: "Gedanke",
+    kind: "Musikvideo · Aquarell",
+    duration: '3:20',
+    text: "Ein Junge wandert durch eine helle Aquarell-Landschaft, Worte tauchen am Himmel auf und verwehen wieder. Ein stilles Lied über Gedanken, die kommen und gehen.",
+    src: './assets/videos/gedanke.mp4',
+    poster: './assets/videos/gedanke.webp'
+  },
+  {
+    id: 'what-is-real',
+    group: 'musik',
+    title: "What Is Real?",
+    kind: "Musikvideo",
+    duration: '3:50',
+    text: "Ein dunkler Raum, ein Tisch, eine verschlossene Tür und langsam wanderndes Licht. Ein ruhiges Bild, damit die Musik den Raum füllt.",
+    src: './assets/videos/what-is-real.mp4',
+    poster: './assets/videos/what-is-real.webp'
+  },
+  {
     id: 'rumpelstilzchen-c64',
     group: 'musik',
     title: 'Rumpelstilzchen – Feuerkreis',

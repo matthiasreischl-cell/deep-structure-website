@@ -1,4 +1,4 @@
-import { vinylReleases, channels, shop, radio, vinylShelf, projects, projectsTeaser, projectDeck, comics, comicsShelf, videos, videoGroups, videoShelf } from './data/world-data.js?v=19';
+import { vinylReleases, channels, shop, radio, vinylShelf, projects, projectsTeaser, projectDeck, comics, comicsShelf, videos, videoGroups, videoShelf } from './data/world-data.js?v=20';
 
 const world = document.getElementById('world');
 const scene = document.getElementById('worldScene');
@@ -424,6 +424,7 @@ function openVideos(startId) {
       current = video;
       player.pause();
       player.poster = video.poster || '';
+      player.classList.toggle('is-portrait', Boolean(video.portrait));
       player.setAttribute('aria-label', video.title + ' – ' + video.kind);
       const source = el('source');
       source.src = video.src;

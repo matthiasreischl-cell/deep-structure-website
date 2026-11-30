@@ -566,3 +566,7 @@ body.dlgart .dlg .dlg-name { min-width: 120px; height: 34px; font-size: 15px; to
 #demobadge { position: absolute; top: 14px; right: 16px; z-index: 60; padding: 6px 14px; font-family: 'IM Fell English SC', serif;
 font-size: 15px; letter-spacing: 3px; color: #1a0f08; background: #e8b84a; border: 2px solid #3a0e0a; transform: rotate(3deg); box-shadow: 0 4px 14px rgba(0,0,0,.6); }
 #demonote { margin-top: 10px; font-size: 14px; color: #d8c090; font-style: italic; max-width: 360px; margin-left: auto; margin-right: auto; }
+.legal { margin-top: 10px; font-size: 13px; text-align: center; }
+.legal a { color: #d8c090; text-decoration: underline; text-underline-offset: 2px; }
+#titlebox .legal a { text-shadow: 0 1px 4px #000; }
+.legal a:hover, .legal a:focus-visible { color: #f3d49b; }
